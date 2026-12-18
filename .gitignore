@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!terraform.tfvars.example
+.terraform.lock.hcl.bak
+# Secrets / keys
+*.pem
+*.ppk
+.aws/
+credentials
+# File tạm của Claude
+CLAUDE_README.md
+# Ảnh chụp & báo cáo nháp (tuỳ chọn)
+~$*
+cloudformation/packaged.yaml

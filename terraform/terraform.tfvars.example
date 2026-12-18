@@ -1,0 +1,2 @@
+# Copy thành terraform.tfvars rồi sửa (file này bị .gitignore, không lên GitHub)
+allowed_ssh_cidrs = ["1.2.3.4/32"] # IP công khai của bạn: curl ifconfig.me
